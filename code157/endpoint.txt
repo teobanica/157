@@ -1,0 +1,10 @@
+g3 upper bound including the tail 120328442228731461412031864919227090502254450/69084813066984461189687397283238533599212217 < 871/500
+large end 69113/82100 binary ends, odd prime 205941/245000
+(2, 2, 2) [1, 4, 19, 98, 531, 2974] Fourier reversal, both word tests and trace bound OK
+degree 4, one support / both supports / dimension 443 197 197
+(2, 3, 2) [1, 5, 30, 197, 1366] Fourier reversal, both word tests and trace bound OK
+(3, 2, 3) [1, 6, 44, 356, 3056] Fourier reversal, both word tests and trace bound OK
+(3, 3, 2) [1, 6, 44, 356] Fourier reversal, both word tests and trace bound OK
+(2, 3, 3) [1, 6, 44, 356] Fourier reversal, both word tests and trace bound OK
+(2, 5, 2) [1, 7, 58, 527] Fourier reversal, both word tests and trace bound OK
+(3, 3, 3) [1, 7, 61, 591] Fourier reversal, both word tests and trace bound OK

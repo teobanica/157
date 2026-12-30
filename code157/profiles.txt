@@ -1,0 +1,20 @@
+switched False
+row supports [(4, 4), (8, 6)]
+torus
+edges 5376 components 7 sizes [16, 16, 16, 16, 64, 64, 64]
+level 1
+edges 1920 components 16 sizes [16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]
+level 2
+edges 4224 components 7 sizes [16, 16, 16, 16, 64, 64, 64]
+level 3
+edges 5376 components 7 sizes [16, 16, 16, 16, 64, 64, 64]
+switched True
+row supports [(4, 4), (8, 4), (10, 2)]
+torus
+edges 7624 components 5 sizes [16, 16, 32, 64, 128]
+level 1
+edges 1920 components 16 sizes [16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]
+level 2
+edges 4512 components 6 sizes [16, 16, 32, 64, 64, 64]
+level 3
+edges 7624 components 5 sizes [16, 16, 32, 64, 128]

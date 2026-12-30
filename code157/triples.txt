@@ -1,0 +1,2 @@
+switched True triangle types 31 rank 225 upper 31 last 0 12 15 4 10
+switched False triangle types 58 rank 198 upper 58 last 0 12 15 4 10

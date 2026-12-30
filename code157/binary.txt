@@ -1,0 +1,4 @@
+depth 4: [1, 1, 5, 31, 213, 1556, 11843, 92842, 744277, 6072124, 50244660, 420634039, 3556069395]
+inner group 2 balanced tuples excluded, 2 to 8 runs: [1, 3, 10, 35]
+inner group 4 balanced tuples excluded, 2 to 8 runs: [1, 7, 64, 679]
+inner group 8 balanced tuples excluded, 2 to 8 runs: [1, 15, 316, 8303]
